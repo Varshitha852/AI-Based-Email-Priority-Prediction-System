@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}<div class="card-s mb-3"><div class="d-flex justify-content-between"><h5>{{ e.subject }}</h5><span class="badge-p {{ e.priority|lower }}">{{ e.priority }}</span></div>
+<p class="text-muted">From {{ e.sender }} &middot; {{ e.received_at.strftime('%d %b %Y %H:%M') }}</p><p style="white-space:pre-wrap">{{ e.body }}</p></div>
+<div class="row g-3"><div class="col-md-6"><div class="card-s"><h6>AI prediction</h6>
+<p>Predicted: <b>{{ e.prediction.label }}</b> ({{ e.prediction.confidence }}% confidence)</p>
+<p>Influential words: {{ e.prediction.keywords or '—' }}</p><small class="text-muted">Model {{ e.prediction.model_version }}</small></div></div>
+<div class="col-md-6"><div class="card-s"><h6>Correct the priority</h6><form method="post" action="{{ url_for('feedback',eid=e.id) }}" class="d-flex gap-2"><input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<select name="label" class="form-select">{% for p in PRIORITIES %}<option {{ 'selected' if p==e.priority }}>{{ p }}</option>{% endfor %}</select><button class="btn btn-navy">Save</button></form>
+<small class="text-muted">Corrections are stored and used only when the model is retrained.</small></div></div></div>{% endblock %}

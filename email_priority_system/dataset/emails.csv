@@ -1,0 +1,601 @@
+sender,subject,body,priority
+Anita,ASAP: fee payment,Please respond immediately. This must be resolved within the next two hours. Immediate action is required to avoid loss of data and service.,Urgent
+Anita,ASAP: fee payment,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Anita,ASAP: hall ticket issue,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Anita,ASAP: security breach,Please respond immediately. This must be resolved within the next two hours. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Anita,ASAP: visa document,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Anita,Action required today: database crash,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now.,Urgent
+Anita,Action required today: hall ticket issue,Failure to act today will result in serious consequences. This is an emergency and needs your attention right now.,Urgent
+Anita,Action required today: server outage,"Immediate action is required to avoid loss of data and service. Immediate action is required to avoid loss of data and service. Here is your weekly summary of news and updates, no action needed.",Urgent
+Anita,Action required today: visa document,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now.,Urgent
+Anita,Approval needed for budget proposal,Please confirm your availability and share your feedback soon. Please confirm your availability and share your feedback soon.,Important
+Anita,Approval needed for budget proposal,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Anita,Approval needed for interview schedule,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Anita,Approval needed for team meeting agenda,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Anita,Critical: client escalation - respond now,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Anita,Critical: client escalation - respond now,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Anita,Critical: client escalation - respond now,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Anita,Critical: fee payment - respond now,Failure to act today will result in serious consequences. This is an emergency and needs your attention right now.,Urgent
+Anita,Critical: fee payment - respond now,"The deadline expires today, confirm at once or access will be blocked. This is an emergency and needs your attention right now.",Urgent
+Anita,Critical: visa document - respond now,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Anita,FYI: new blog posts,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Anita,Feedback requested on assignment submission,Kindly review the attached document and reply by the end of this week. Your input is needed before the meeting next Monday.,Important
+Anita,Feedback requested on course registration,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Anita,Feedback requested on internship application,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Anita,Feedback requested on performance review,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Anita,Feedback requested on project report,"Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday. The deadline expires today, confirm at once or access will be blocked.",Important
+Anita,Final notice: client escalation deadline in hours,Failure to act today will result in serious consequences. Failure to act today will result in serious consequences.,Urgent
+Anita,Final notice: fee payment deadline in hours,Please respond immediately. This must be resolved within the next two hours. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Anita,Final notice: fee payment deadline in hours,"The deadline expires today, confirm at once or access will be blocked. Immediate action is required to avoid loss of data and service. Your input is needed before the meeting next Monday.",Urgent
+Anita,Final notice: payment failure deadline in hours,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Anita,Final notice: payment failure deadline in hours,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Anita,Final notice: project submission deadline in hours,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now. We request your approval so that the process can move forward next week.,Urgent
+Anita,Meeting scheduled: assignment submission,We request your approval so that the process can move forward next week. We request your approval so that the process can move forward next week. Just sharing some information for your reference whenever you are free.,Important
+Anita,Meeting scheduled: lab record,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Anita,Meeting scheduled: placement drive,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Anita,Newsletter: app release notes,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Anita,Newsletter: app release notes,"Here is your weekly summary of news and updates, no action needed. Here is your weekly summary of news and updates, no action needed.",Normal
+Anita,Newsletter: club activities,"Here is your weekly summary of news and updates, no action needed. Just sharing some information for your reference whenever you are free.",Normal
+Anita,Newsletter: club activities,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event. Please respond immediately. This must be resolved within the next two hours.,Normal
+Anita,Newsletter: holiday greetings,"Thank you for being part of our community, enjoy the latest stories. Just sharing some information for your reference whenever you are free.",Normal
+Anita,Please review internship application,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Anita,Please review lab record,Kindly review the attached document and reply by the end of this week. We request your approval so that the process can move forward next week. Please respond immediately. This must be resolved within the next two hours.,Important
+Anita,Please review lab record,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon. Check out the latest offers and articles at your convenience.",Important
+Anita,Please review placement drive,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon. This is an emergency and needs your attention right now.",Important
+Anita,Please review placement drive,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly.",Important
+Anita,Please review project report,We request your approval so that the process can move forward next week. Your input is needed before the meeting next Monday.,Important
+Anita,Reminder: assignment submission due this week,We request your approval so that the process can move forward next week. Your input is needed before the meeting next Monday.,Important
+Anita,Reminder: course registration due this week,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Anita,Reminder: lab record due this week,We request your approval so that the process can move forward next week. We request your approval so that the process can move forward next week.,Important
+Anita,Reminder: performance review due this week,Your input is needed before the meeting next Monday. We request your approval so that the process can move forward next week.,Important
+Anita,Reminder: placement drive due this week,Your input is needed before the meeting next Monday. We request your approval so that the process can move forward next week.,Important
+Anita,Thanks for joining app release notes,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free.,Normal
+Anita,Thanks for joining community news,"Here is your weekly summary of news and updates, no action needed. Check out the latest offers and articles at your convenience.",Normal
+Anita,Thanks for joining community news,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Anita,Thanks for joining holiday greetings,Sharing a few photos and highlights from the recent event. Just sharing some information for your reference whenever you are free.,Normal
+Anita,Thanks for joining photo gallery,Check out the latest offers and articles at your convenience. Just sharing some information for your reference whenever you are free.,Normal
+Anita,URGENT: database crash needs immediate action,Please respond immediately. This must be resolved within the next two hours. Immediate action is required to avoid loss of data and service.,Urgent
+Anita,URGENT: hall ticket issue needs immediate action,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Anita,URGENT: security breach needs immediate action,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Anita,Update: lunch menu,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Anita,Update: new blog posts,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience.,Normal
+Anita,Update: new blog posts,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event. Failure to act today will result in serious consequences.,Normal
+Anita,Weekly digest: app release notes,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event.,Normal
+Anita,Weekly digest: club activities,"Sharing a few photos and highlights from the recent event. Here is your weekly summary of news and updates, no action needed.",Normal
+Anita,Weekly digest: lunch menu,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Anita,Weekly digest: new blog posts,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free.,Normal
+Anita,Weekly digest: product offers,"Here is your weekly summary of news and updates, no action needed. Sharing a few photos and highlights from the recent event.",Normal
+Arjun,ASAP: account suspension,Please respond immediately. This must be resolved within the next two hours. Failure to act today will result in serious consequences.,Urgent
+Arjun,ASAP: payment failure,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Arjun,ASAP: payment failure,"The deadline expires today, confirm at once or access will be blocked. Immediate action is required to avoid loss of data and service.",Urgent
+Arjun,ASAP: server outage,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Arjun,Action required today: client escalation,This is an emergency and needs your attention right now. This is an emergency and needs your attention right now.,Urgent
+Arjun,Action required today: database crash,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Arjun,Action required today: payment failure,Please respond immediately. This must be resolved within the next two hours. Failure to act today will result in serious consequences. We request your approval so that the process can move forward next week.,Urgent
+Arjun,Approval needed for internship application,We request your approval so that the process can move forward next week. Your input is needed before the meeting next Monday.,Important
+Arjun,Approval needed for interview schedule,"Your input is needed before the meeting next Monday. This is an important update, please plan your work accordingly.",Important
+Arjun,Approval needed for performance review,Please confirm your availability and share your feedback soon. Please confirm your availability and share your feedback soon.,Important
+Arjun,Approval needed for placement drive,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Arjun,Approval needed for project report,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday. Please respond immediately. This must be resolved within the next two hours.,Important
+Arjun,Approval needed for team meeting agenda,Please confirm your availability and share your feedback soon. We request your approval so that the process can move forward next week.,Important
+Arjun,Critical: hall ticket issue - respond now,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Arjun,Critical: hall ticket issue - respond now,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Arjun,Critical: hall ticket issue - respond now,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Arjun,Critical: payment failure - respond now,This is an emergency and needs your attention right now. Immediate action is required to avoid loss of data and service.,Urgent
+Arjun,Critical: project submission - respond now,Immediate action is required to avoid loss of data and service. Immediate action is required to avoid loss of data and service.,Urgent
+Arjun,Critical: project submission - respond now,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Arjun,FYI: app release notes,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event.,Normal
+Arjun,FYI: community news,Check out the latest offers and articles at your convenience. Sharing a few photos and highlights from the recent event.,Normal
+Arjun,FYI: holiday greetings,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event. Please respond immediately. This must be resolved within the next two hours.",Normal
+Arjun,Feedback requested on course registration,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Arjun,Feedback requested on course registration,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Arjun,Feedback requested on interview schedule,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Arjun,Feedback requested on interview schedule,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Arjun,Feedback requested on lab record,Your input is needed before the meeting next Monday. Please confirm your availability and share your feedback soon.,Important
+Arjun,Feedback requested on performance review,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Arjun,Feedback requested on placement drive,Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday.,Important
+Arjun,Feedback requested on team meeting agenda,Please confirm your availability and share your feedback soon. Please confirm your availability and share your feedback soon.,Important
+Arjun,Final notice: account suspension deadline in hours,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours. Please confirm your availability and share your feedback soon.,Urgent
+Arjun,Final notice: security breach deadline in hours,This is an emergency and needs your attention right now. Immediate action is required to avoid loss of data and service.,Urgent
+Arjun,Final notice: server outage deadline in hours,Failure to act today will result in serious consequences. Immediate action is required to avoid loss of data and service.,Urgent
+Arjun,Meeting scheduled: interview schedule,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Arjun,Meeting scheduled: interview schedule,"This is an important update, please plan your work accordingly. Kindly review the attached document and reply by the end of this week.",Important
+Arjun,Meeting scheduled: team meeting agenda,We request your approval so that the process can move forward next week. Kindly review the attached document and reply by the end of this week.,Important
+Arjun,Meeting scheduled: team meeting agenda,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly.",Important
+Arjun,Newsletter: app release notes,"Here is your weekly summary of news and updates, no action needed. Thank you for being part of our community, enjoy the latest stories.",Normal
+Arjun,Newsletter: club activities,"Here is your weekly summary of news and updates, no action needed. Just sharing some information for your reference whenever you are free.",Normal
+Arjun,Newsletter: holiday greetings,Sharing a few photos and highlights from the recent event. Just sharing some information for your reference whenever you are free. Kindly review the attached document and reply by the end of this week.,Normal
+Arjun,Newsletter: holiday greetings,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Arjun,Newsletter: new blog posts,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Arjun,Newsletter: reading list,"Thank you for being part of our community, enjoy the latest stories. Just sharing some information for your reference whenever you are free. Please confirm your availability and share your feedback soon.",Normal
+Arjun,Newsletter: reading list,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Arjun,Please review assignment submission,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Arjun,Please review performance review,Kindly review the attached document and reply by the end of this week. Please confirm your availability and share your feedback soon.,Important
+Arjun,Please review performance review,"This is an important update, please plan your work accordingly. This is an important update, please plan your work accordingly.",Important
+Arjun,Please review performance review,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Arjun,Please review placement drive,We request your approval so that the process can move forward next week. Your input is needed before the meeting next Monday.,Important
+Arjun,Please review team meeting agenda,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Arjun,Reminder: team meeting agenda due this week,We request your approval so that the process can move forward next week. Please confirm your availability and share your feedback soon.,Important
+Arjun,Reminder: team meeting agenda due this week,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly. Failure to act today will result in serious consequences.",Important
+Arjun,Thanks for joining club activities,"Thank you for being part of our community, enjoy the latest stories. Just sharing some information for your reference whenever you are free.",Normal
+Arjun,Thanks for joining holiday greetings,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience.,Normal
+Arjun,Thanks for joining new blog posts,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Arjun,Thanks for joining photo gallery,Check out the latest offers and articles at your convenience. Sharing a few photos and highlights from the recent event.,Normal
+Arjun,Thanks for joining product offers,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Arjun,URGENT: account suspension needs immediate action,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Arjun,URGENT: database crash needs immediate action,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Arjun,URGENT: fee payment needs immediate action,This is an emergency and needs your attention right now. Immediate action is required to avoid loss of data and service.,Urgent
+Arjun,URGENT: payment failure needs immediate action,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Arjun,URGENT: payment failure needs immediate action,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Arjun,URGENT: security breach needs immediate action,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Arjun,URGENT: security breach needs immediate action,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Arjun,URGENT: visa document needs immediate action,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Arjun,Update: app release notes,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event.,Normal
+Arjun,Update: holiday greetings,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Arjun,Update: new blog posts,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Arjun,Update: reading list,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience. Your input is needed before the meeting next Monday.,Normal
+Arjun,Update: reading list,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Arjun,Update: reading list,Sharing a few photos and highlights from the recent event. Check out the latest offers and articles at your convenience.,Normal
+Arjun,Weekly digest: club activities,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Arjun,Weekly digest: community news,"Here is your weekly summary of news and updates, no action needed. Thank you for being part of our community, enjoy the latest stories.",Normal
+Arjun,Weekly digest: holiday greetings,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Arjun,Weekly digest: new blog posts,"Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event. The deadline expires today, confirm at once or access will be blocked.",Normal
+Arjun,Weekly digest: product offers,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Kiran,ASAP: hall ticket issue,Failure to act today will result in serious consequences. This is an emergency and needs your attention right now.,Urgent
+Kiran,ASAP: payment failure,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked. Your input is needed before the meeting next Monday.",Urgent
+Kiran,ASAP: security breach,Please respond immediately. This must be resolved within the next two hours. Immediate action is required to avoid loss of data and service.,Urgent
+Kiran,Action required today: account suspension,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Kiran,Action required today: account suspension,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked. Check out the latest offers and articles at your convenience.",Urgent
+Kiran,Action required today: account suspension,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now.,Urgent
+Kiran,Action required today: account suspension,Please respond immediately. This must be resolved within the next two hours. Immediate action is required to avoid loss of data and service.,Urgent
+Kiran,Action required today: fee payment,Failure to act today will result in serious consequences. Immediate action is required to avoid loss of data and service.,Urgent
+Kiran,Action required today: payment failure,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Kiran,Action required today: security breach,"The deadline expires today, confirm at once or access will be blocked. This is an emergency and needs your attention right now.",Urgent
+Kiran,Action required today: server outage,"This is an emergency and needs your attention right now. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Kiran,Approval needed for budget proposal,We request your approval so that the process can move forward next week. Your input is needed before the meeting next Monday.,Important
+Kiran,Approval needed for internship application,Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday.,Important
+Kiran,Approval needed for lab record,"Your input is needed before the meeting next Monday. This is an important update, please plan your work accordingly.",Important
+Kiran,Approval needed for placement drive,We request your approval so that the process can move forward next week. Kindly review the attached document and reply by the end of this week.,Important
+Kiran,Approval needed for project report,"Kindly review the attached document and reply by the end of this week. This is an important update, please plan your work accordingly.",Important
+Kiran,Critical: database crash - respond now,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Kiran,Critical: database crash - respond now,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours. Kindly review the attached document and reply by the end of this week.,Urgent
+Kiran,Critical: fee payment - respond now,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Kiran,Critical: hall ticket issue - respond now,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Kiran,Critical: hall ticket issue - respond now,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now.,Urgent
+Kiran,Critical: project submission - respond now,Please respond immediately. This must be resolved within the next two hours. This is an emergency and needs your attention right now.,Urgent
+Kiran,Critical: security breach - respond now,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now.,Urgent
+Kiran,Critical: security breach - respond now,Please respond immediately. This must be resolved within the next two hours. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Kiran,Critical: security breach - respond now,Please respond immediately. This must be resolved within the next two hours. This is an emergency and needs your attention right now.,Urgent
+Kiran,Critical: server outage - respond now,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Kiran,FYI: community news,Check out the latest offers and articles at your convenience. Sharing a few photos and highlights from the recent event.,Normal
+Kiran,FYI: community news,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Kiran,FYI: holiday greetings,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event.,Normal
+Kiran,FYI: new blog posts,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Kiran,FYI: reading list,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Kiran,Feedback requested on assignment submission,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Kiran,Feedback requested on internship application,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Kiran,Feedback requested on interview schedule,Please confirm your availability and share your feedback soon. We request your approval so that the process can move forward next week.,Important
+Kiran,Feedback requested on lab record,"Your input is needed before the meeting next Monday. This is an important update, please plan your work accordingly.",Important
+Kiran,Feedback requested on performance review,We request your approval so that the process can move forward next week. Please confirm your availability and share your feedback soon. Please respond immediately. This must be resolved within the next two hours.,Important
+Kiran,Feedback requested on placement drive,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Kiran,Final notice: client escalation deadline in hours,Immediate action is required to avoid loss of data and service. Immediate action is required to avoid loss of data and service.,Urgent
+Kiran,Final notice: database crash deadline in hours,Please respond immediately. This must be resolved within the next two hours. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Kiran,Final notice: database crash deadline in hours,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Kiran,Final notice: security breach deadline in hours,Please respond immediately. This must be resolved within the next two hours. Immediate action is required to avoid loss of data and service.,Urgent
+Kiran,Final notice: security breach deadline in hours,"The deadline expires today, confirm at once or access will be blocked. Immediate action is required to avoid loss of data and service.",Urgent
+Kiran,Final notice: visa document deadline in hours,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Kiran,Meeting scheduled: course registration,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Kiran,Meeting scheduled: internship application,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Kiran,Meeting scheduled: placement drive,Kindly review the attached document and reply by the end of this week. We request your approval so that the process can move forward next week.,Important
+Kiran,Meeting scheduled: placement drive,Please confirm your availability and share your feedback soon. Please confirm your availability and share your feedback soon.,Important
+Kiran,Meeting scheduled: team meeting agenda,Kindly review the attached document and reply by the end of this week. We request your approval so that the process can move forward next week.,Important
+Kiran,Meeting scheduled: team meeting agenda,Your input is needed before the meeting next Monday. Please confirm your availability and share your feedback soon.,Important
+Kiran,Newsletter: club activities,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free.,Normal
+Kiran,Newsletter: club activities,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Kiran,Newsletter: community news,"Here is your weekly summary of news and updates, no action needed. Check out the latest offers and articles at your convenience. Failure to act today will result in serious consequences.",Normal
+Kiran,Newsletter: community news,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event.,Normal
+Kiran,Newsletter: photo gallery,"Here is your weekly summary of news and updates, no action needed. Just sharing some information for your reference whenever you are free.",Normal
+Kiran,Newsletter: product offers,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Kiran,Please review assignment submission,"This is an important update, please plan your work accordingly. Kindly review the attached document and reply by the end of this week.",Important
+Kiran,Please review interview schedule,"Your input is needed before the meeting next Monday. This is an important update, please plan your work accordingly.",Important
+Kiran,Please review performance review,"Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday. Thank you for being part of our community, enjoy the latest stories.",Important
+Kiran,Please review project report,"This is an important update, please plan your work accordingly. This is an important update, please plan your work accordingly.",Important
+Kiran,Please review team meeting agenda,Please confirm your availability and share your feedback soon. We request your approval so that the process can move forward next week.,Important
+Kiran,Reminder: internship application due this week,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Kiran,Reminder: team meeting agenda due this week,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Kiran,Reminder: team meeting agenda due this week,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly.",Important
+Kiran,Thanks for joining community news,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Kiran,URGENT: fee payment needs immediate action,"The deadline expires today, confirm at once or access will be blocked. Immediate action is required to avoid loss of data and service.",Urgent
+Kiran,URGENT: hall ticket issue needs immediate action,Immediate action is required to avoid loss of data and service. Immediate action is required to avoid loss of data and service.,Urgent
+Kiran,URGENT: payment failure needs immediate action,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Kiran,URGENT: project submission needs immediate action,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Kiran,URGENT: security breach needs immediate action,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Kiran,URGENT: security breach needs immediate action,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Kiran,URGENT: security breach needs immediate action,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Kiran,URGENT: security breach needs immediate action,This is an emergency and needs your attention right now. Immediate action is required to avoid loss of data and service.,Urgent
+Kiran,Update: app release notes,"Here is your weekly summary of news and updates, no action needed. Just sharing some information for your reference whenever you are free.",Normal
+Kiran,Update: app release notes,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Kiran,Update: campus events,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Kiran,Update: campus events,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Kiran,Update: new blog posts,Sharing a few photos and highlights from the recent event. Just sharing some information for your reference whenever you are free.,Normal
+Kiran,Update: product offers,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Kiran,Update: reading list,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event.,Normal
+Kiran,Update: reading list,Sharing a few photos and highlights from the recent event. Check out the latest offers and articles at your convenience.,Normal
+Kiran,Weekly digest: app release notes,Check out the latest offers and articles at your convenience. Just sharing some information for your reference whenever you are free. Your input is needed before the meeting next Monday.,Normal
+Kiran,Weekly digest: campus events,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience.,Normal
+Kiran,Weekly digest: campus events,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Kiran,Weekly digest: lunch menu,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free. Kindly review the attached document and reply by the end of this week.,Normal
+Kiran,Weekly digest: lunch menu,"Sharing a few photos and highlights from the recent event. Here is your weekly summary of news and updates, no action needed.",Normal
+Kiran,Weekly digest: product offers,Check out the latest offers and articles at your convenience. Sharing a few photos and highlights from the recent event.,Normal
+Meena,ASAP: account suspension,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Meena,ASAP: account suspension,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Meena,ASAP: client escalation,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Meena,ASAP: fee payment,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Meena,ASAP: hall ticket issue,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Meena,ASAP: hall ticket issue,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours. Check out the latest offers and articles at your convenience.",Urgent
+Meena,ASAP: visa document,Please respond immediately. This must be resolved within the next two hours. Immediate action is required to avoid loss of data and service.,Urgent
+Meena,Action required today: database crash,This is an emergency and needs your attention right now. This is an emergency and needs your attention right now.,Urgent
+Meena,Action required today: project submission,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Meena,Action required today: security breach,Failure to act today will result in serious consequences. Immediate action is required to avoid loss of data and service.,Urgent
+Meena,Action required today: security breach,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Meena,Approval needed for interview schedule,"Kindly review the attached document and reply by the end of this week. This is an important update, please plan your work accordingly. Just sharing some information for your reference whenever you are free.",Important
+Meena,Approval needed for interview schedule,"This is an important update, please plan your work accordingly. This is an important update, please plan your work accordingly.",Important
+Meena,Approval needed for lab record,"This is an important update, please plan your work accordingly. Kindly review the attached document and reply by the end of this week.",Important
+Meena,Critical: fee payment - respond now,"The deadline expires today, confirm at once or access will be blocked. This is an emergency and needs your attention right now. Here is your weekly summary of news and updates, no action needed.",Urgent
+Meena,Critical: payment failure - respond now,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Meena,Critical: visa document - respond now,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Meena,FYI: app release notes,Sharing a few photos and highlights from the recent event. Check out the latest offers and articles at your convenience.,Normal
+Meena,FYI: new blog posts,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Meena,FYI: photo gallery,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Meena,FYI: reading list,"Just sharing some information for your reference whenever you are free. Here is your weekly summary of news and updates, no action needed.",Normal
+Meena,Feedback requested on interview schedule,"This is an important update, please plan your work accordingly. This is an important update, please plan your work accordingly.",Important
+Meena,Feedback requested on project report,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week. Just sharing some information for your reference whenever you are free.,Important
+Meena,Feedback requested on project report,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Meena,Final notice: client escalation deadline in hours,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Meena,Final notice: client escalation deadline in hours,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Meena,Final notice: security breach deadline in hours,"This is an emergency and needs your attention right now. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Meena,Final notice: visa document deadline in hours,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Meena,Final notice: visa document deadline in hours,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now.,Urgent
+Meena,Meeting scheduled: assignment submission,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Meena,Meeting scheduled: assignment submission,"This is an important update, please plan your work accordingly. Kindly review the attached document and reply by the end of this week.",Important
+Meena,Meeting scheduled: budget proposal,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Meena,Meeting scheduled: course registration,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Meena,Meeting scheduled: internship application,We request your approval so that the process can move forward next week. We request your approval so that the process can move forward next week.,Important
+Meena,Meeting scheduled: interview schedule,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Meena,Meeting scheduled: interview schedule,Kindly review the attached document and reply by the end of this week. Your input is needed before the meeting next Monday.,Important
+Meena,Newsletter: community news,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience.,Normal
+Meena,Newsletter: lunch menu,Check out the latest offers and articles at your convenience. Just sharing some information for your reference whenever you are free.,Normal
+Meena,Newsletter: lunch menu,"Just sharing some information for your reference whenever you are free. Here is your weekly summary of news and updates, no action needed.",Normal
+Meena,Newsletter: lunch menu,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Meena,Newsletter: new blog posts,"Just sharing some information for your reference whenever you are free. Here is your weekly summary of news and updates, no action needed.",Normal
+Meena,Newsletter: product offers,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Meena,Newsletter: reading list,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Meena,Please review course registration,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Meena,Please review interview schedule,Kindly review the attached document and reply by the end of this week. Your input is needed before the meeting next Monday.,Important
+Meena,Please review performance review,Kindly review the attached document and reply by the end of this week. We request your approval so that the process can move forward next week.,Important
+Meena,Please review placement drive,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Meena,Reminder: assignment submission due this week,Your input is needed before the meeting next Monday. We request your approval so that the process can move forward next week.,Important
+Meena,Reminder: course registration due this week,"Kindly review the attached document and reply by the end of this week. This is an important update, please plan your work accordingly. This is an emergency and needs your attention right now.",Important
+Meena,Reminder: course registration due this week,Kindly review the attached document and reply by the end of this week. Your input is needed before the meeting next Monday.,Important
+Meena,Reminder: performance review due this week,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Meena,Reminder: project report due this week,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Meena,Reminder: project report due this week,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Meena,Thanks for joining app release notes,Check out the latest offers and articles at your convenience. Sharing a few photos and highlights from the recent event.,Normal
+Meena,Thanks for joining campus events,Sharing a few photos and highlights from the recent event. Just sharing some information for your reference whenever you are free.,Normal
+Meena,Thanks for joining holiday greetings,Check out the latest offers and articles at your convenience. Just sharing some information for your reference whenever you are free.,Normal
+Meena,Thanks for joining photo gallery,"Here is your weekly summary of news and updates, no action needed. Sharing a few photos and highlights from the recent event.",Normal
+Meena,Thanks for joining product offers,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Meena,URGENT: account suspension needs immediate action,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Meena,URGENT: client escalation needs immediate action,"The deadline expires today, confirm at once or access will be blocked. This is an emergency and needs your attention right now.",Urgent
+Meena,URGENT: database crash needs immediate action,This is an emergency and needs your attention right now. Immediate action is required to avoid loss of data and service.,Urgent
+Meena,Update: campus events,Check out the latest offers and articles at your convenience. Sharing a few photos and highlights from the recent event.,Normal
+Meena,Update: club activities,"Here is your weekly summary of news and updates, no action needed. Sharing a few photos and highlights from the recent event.",Normal
+Meena,Update: holiday greetings,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Meena,Update: holiday greetings,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event.,Normal
+Meena,Update: product offers,Sharing a few photos and highlights from the recent event. Just sharing some information for your reference whenever you are free.,Normal
+Meena,Update: reading list,Sharing a few photos and highlights from the recent event. Just sharing some information for your reference whenever you are free.,Normal
+Meena,Weekly digest: campus events,"Check out the latest offers and articles at your convenience. Here is your weekly summary of news and updates, no action needed.",Normal
+Meena,Weekly digest: community news,"Here is your weekly summary of news and updates, no action needed. Here is your weekly summary of news and updates, no action needed.",Normal
+Meena,Weekly digest: holiday greetings,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Meena,Weekly digest: new blog posts,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Priya,ASAP: client escalation,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Priya,ASAP: database crash,Please respond immediately. This must be resolved within the next two hours. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Priya,ASAP: fee payment,"The deadline expires today, confirm at once or access will be blocked. Immediate action is required to avoid loss of data and service.",Urgent
+Priya,ASAP: hall ticket issue,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Priya,ASAP: project submission,Immediate action is required to avoid loss of data and service. Immediate action is required to avoid loss of data and service.,Urgent
+Priya,Action required today: hall ticket issue,Please respond immediately. This must be resolved within the next two hours. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Priya,Action required today: payment failure,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Priya,Action required today: security breach,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Priya,Action required today: visa document,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Priya,Approval needed for internship application,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Priya,Approval needed for interview schedule,Please confirm your availability and share your feedback soon. We request your approval so that the process can move forward next week.,Important
+Priya,Approval needed for lab record,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Priya,Approval needed for lab record,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Priya,Approval needed for lab record,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly.",Important
+Priya,Critical: client escalation - respond now,Failure to act today will result in serious consequences. Failure to act today will result in serious consequences.,Urgent
+Priya,Critical: database crash - respond now,Please respond immediately. This must be resolved within the next two hours. Immediate action is required to avoid loss of data and service.,Urgent
+Priya,Critical: fee payment - respond now,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Priya,Critical: security breach - respond now,This is an emergency and needs your attention right now. Failure to act today will result in serious consequences.,Urgent
+Priya,FYI: club activities,"Here is your weekly summary of news and updates, no action needed. Sharing a few photos and highlights from the recent event.",Normal
+Priya,FYI: community news,"Here is your weekly summary of news and updates, no action needed. Here is your weekly summary of news and updates, no action needed. This is an important update, please plan your work accordingly.",Normal
+Priya,Feedback requested on budget proposal,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Priya,Feedback requested on course registration,Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday.,Important
+Priya,Feedback requested on lab record,Please confirm your availability and share your feedback soon. Please confirm your availability and share your feedback soon.,Important
+Priya,Feedback requested on placement drive,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Priya,Feedback requested on placement drive,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Priya,Feedback requested on project report,"Kindly review the attached document and reply by the end of this week. This is an important update, please plan your work accordingly. Just sharing some information for your reference whenever you are free.",Important
+Priya,Final notice: database crash deadline in hours,"The deadline expires today, confirm at once or access will be blocked. Failure to act today will result in serious consequences.",Urgent
+Priya,Final notice: database crash deadline in hours,This is an emergency and needs your attention right now. Immediate action is required to avoid loss of data and service.,Urgent
+Priya,Final notice: hall ticket issue deadline in hours,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Priya,Final notice: payment failure deadline in hours,Please respond immediately. This must be resolved within the next two hours. Failure to act today will result in serious consequences.,Urgent
+Priya,Meeting scheduled: assignment submission,We request your approval so that the process can move forward next week. Your input is needed before the meeting next Monday.,Important
+Priya,Meeting scheduled: course registration,Please confirm your availability and share your feedback soon. Please confirm your availability and share your feedback soon.,Important
+Priya,Meeting scheduled: course registration,We request your approval so that the process can move forward next week. We request your approval so that the process can move forward next week.,Important
+Priya,Meeting scheduled: lab record,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Priya,Meeting scheduled: placement drive,We request your approval so that the process can move forward next week. Kindly review the attached document and reply by the end of this week.,Important
+Priya,Meeting scheduled: placement drive,Your input is needed before the meeting next Monday. We request your approval so that the process can move forward next week.,Important
+Priya,Newsletter: campus events,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event.,Normal
+Priya,Newsletter: holiday greetings,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Priya,Newsletter: photo gallery,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Priya,Please review assignment submission,We request your approval so that the process can move forward next week. We request your approval so that the process can move forward next week.,Important
+Priya,Please review course registration,We request your approval so that the process can move forward next week. Kindly review the attached document and reply by the end of this week.,Important
+Priya,Please review interview schedule,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Priya,Please review performance review,Kindly review the attached document and reply by the end of this week. Please confirm your availability and share your feedback soon.,Important
+Priya,Reminder: assignment submission due this week,Please confirm your availability and share your feedback soon. We request your approval so that the process can move forward next week.,Important
+Priya,Reminder: budget proposal due this week,"This is an important update, please plan your work accordingly. This is an important update, please plan your work accordingly.",Important
+Priya,Reminder: course registration due this week,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Priya,Reminder: internship application due this week,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Priya,Reminder: placement drive due this week,Kindly review the attached document and reply by the end of this week. Your input is needed before the meeting next Monday. Check out the latest offers and articles at your convenience.,Important
+Priya,Reminder: placement drive due this week,"Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday. Thank you for being part of our community, enjoy the latest stories.",Important
+Priya,Reminder: team meeting agenda due this week,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Priya,Thanks for joining app release notes,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event.,Normal
+Priya,Thanks for joining photo gallery,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience.,Normal
+Priya,Thanks for joining photo gallery,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Priya,Thanks for joining reading list,"Here is your weekly summary of news and updates, no action needed. Sharing a few photos and highlights from the recent event.",Normal
+Priya,Thanks for joining reading list,"Sharing a few photos and highlights from the recent event. Check out the latest offers and articles at your convenience. This is an important update, please plan your work accordingly.",Normal
+Priya,URGENT: client escalation needs immediate action,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours. Please confirm your availability and share your feedback soon.,Urgent
+Priya,URGENT: fee payment needs immediate action,Failure to act today will result in serious consequences. Failure to act today will result in serious consequences.,Urgent
+Priya,URGENT: hall ticket issue needs immediate action,"This is an emergency and needs your attention right now. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Priya,URGENT: project submission needs immediate action,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Priya,URGENT: project submission needs immediate action,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Priya,URGENT: security breach needs immediate action,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours. Just sharing some information for your reference whenever you are free.,Urgent
+Priya,Update: app release notes,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event.,Normal
+Priya,Update: club activities,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Priya,Update: new blog posts,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Priya,Weekly digest: app release notes,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Priya,Weekly digest: campus events,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Priya,Weekly digest: community news,"Check out the latest offers and articles at your convenience. Sharing a few photos and highlights from the recent event. The deadline expires today, confirm at once or access will be blocked.",Normal
+Priya,Weekly digest: new blog posts,"Here is your weekly summary of news and updates, no action needed. Thank you for being part of our community, enjoy the latest stories.",Normal
+Priya,Weekly digest: new blog posts,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed. Kindly review the attached document and reply by the end of this week.",Normal
+Priya,Weekly digest: product offers,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Priya,Weekly digest: reading list,"Here is your weekly summary of news and updates, no action needed. Thank you for being part of our community, enjoy the latest stories.",Normal
+Ravi,ASAP: database crash,Immediate action is required to avoid loss of data and service. Immediate action is required to avoid loss of data and service.,Urgent
+Ravi,ASAP: fee payment,Please respond immediately. This must be resolved within the next two hours. Immediate action is required to avoid loss of data and service.,Urgent
+Ravi,ASAP: hall ticket issue,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Ravi,Action required today: hall ticket issue,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Ravi,Action required today: hall ticket issue,"The deadline expires today, confirm at once or access will be blocked. Failure to act today will result in serious consequences.",Urgent
+Ravi,Action required today: hall ticket issue,This is an emergency and needs your attention right now. This is an emergency and needs your attention right now.,Urgent
+Ravi,Action required today: project submission,This is an emergency and needs your attention right now. Failure to act today will result in serious consequences.,Urgent
+Ravi,Action required today: server outage,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Ravi,Approval needed for internship application,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Ravi,Approval needed for lab record,Your input is needed before the meeting next Monday. We request your approval so that the process can move forward next week.,Important
+Ravi,Approval needed for placement drive,"This is an important update, please plan your work accordingly. This is an important update, please plan your work accordingly.",Important
+Ravi,Approval needed for placement drive,Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday.,Important
+Ravi,Critical: client escalation - respond now,Please respond immediately. This must be resolved within the next two hours. This is an emergency and needs your attention right now.,Urgent
+Ravi,Critical: security breach - respond now,"Failure to act today will result in serious consequences. Failure to act today will result in serious consequences. This is an important update, please plan your work accordingly.",Urgent
+Ravi,Critical: security breach - respond now,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Ravi,Critical: visa document - respond now,Immediate action is required to avoid loss of data and service. Immediate action is required to avoid loss of data and service.,Urgent
+Ravi,Critical: visa document - respond now,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Ravi,FYI: campus events,"Check out the latest offers and articles at your convenience. Here is your weekly summary of news and updates, no action needed.",Normal
+Ravi,FYI: campus events,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Ravi,FYI: club activities,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Ravi,FYI: club activities,Sharing a few photos and highlights from the recent event. Check out the latest offers and articles at your convenience.,Normal
+Ravi,FYI: community news,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Ravi,FYI: lunch menu,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Ravi,FYI: new blog posts,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Ravi,FYI: product offers,Check out the latest offers and articles at your convenience. Just sharing some information for your reference whenever you are free.,Normal
+Ravi,FYI: reading list,"Thank you for being part of our community, enjoy the latest stories. Just sharing some information for your reference whenever you are free.",Normal
+Ravi,Feedback requested on assignment submission,"This is an important update, please plan your work accordingly. Kindly review the attached document and reply by the end of this week.",Important
+Ravi,Feedback requested on assignment submission,We request your approval so that the process can move forward next week. We request your approval so that the process can move forward next week.,Important
+Ravi,Feedback requested on budget proposal,Your input is needed before the meeting next Monday. We request your approval so that the process can move forward next week.,Important
+Ravi,Feedback requested on interview schedule,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Ravi,Feedback requested on interview schedule,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Ravi,Feedback requested on placement drive,Please confirm your availability and share your feedback soon. Please confirm your availability and share your feedback soon.,Important
+Ravi,Final notice: project submission deadline in hours,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Ravi,Final notice: server outage deadline in hours,This is an emergency and needs your attention right now. Immediate action is required to avoid loss of data and service.,Urgent
+Ravi,Meeting scheduled: assignment submission,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Ravi,Meeting scheduled: lab record,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Ravi,Meeting scheduled: project report,Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday.,Important
+Ravi,Meeting scheduled: team meeting agenda,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Ravi,Newsletter: holiday greetings,"Check out the latest offers and articles at your convenience. Here is your weekly summary of news and updates, no action needed.",Normal
+Ravi,Newsletter: reading list,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free.,Normal
+Ravi,Please review performance review,Kindly review the attached document and reply by the end of this week. Please confirm your availability and share your feedback soon.,Important
+Ravi,Please review performance review,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Ravi,Please review performance review,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly.",Important
+Ravi,Please review placement drive,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Ravi,Please review placement drive,"This is an important update, please plan your work accordingly. This is an important update, please plan your work accordingly.",Important
+Ravi,Please review placement drive,"Your input is needed before the meeting next Monday. Please confirm your availability and share your feedback soon. Thank you for being part of our community, enjoy the latest stories.",Important
+Ravi,Please review team meeting agenda,We request your approval so that the process can move forward next week. We request your approval so that the process can move forward next week.,Important
+Ravi,Please review team meeting agenda,We request your approval so that the process can move forward next week. Your input is needed before the meeting next Monday.,Important
+Ravi,Reminder: assignment submission due this week,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Ravi,Reminder: interview schedule due this week,Kindly review the attached document and reply by the end of this week. Please confirm your availability and share your feedback soon.,Important
+Ravi,Reminder: interview schedule due this week,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Ravi,Reminder: lab record due this week,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Ravi,Thanks for joining app release notes,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Ravi,Thanks for joining campus events,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free.,Normal
+Ravi,Thanks for joining campus events,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Ravi,Thanks for joining club activities,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience.,Normal
+Ravi,Thanks for joining club activities,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Ravi,Thanks for joining club activities,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event.,Normal
+Ravi,Thanks for joining community news,"Here is your weekly summary of news and updates, no action needed. Just sharing some information for your reference whenever you are free.",Normal
+Ravi,Thanks for joining community news,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event.,Normal
+Ravi,Thanks for joining lunch menu,"Thank you for being part of our community, enjoy the latest stories. Just sharing some information for your reference whenever you are free.",Normal
+Ravi,Thanks for joining new blog posts,"Check out the latest offers and articles at your convenience. Here is your weekly summary of news and updates, no action needed.",Normal
+Ravi,Thanks for joining new blog posts,"Here is your weekly summary of news and updates, no action needed. Here is your weekly summary of news and updates, no action needed.",Normal
+Ravi,URGENT: database crash needs immediate action,"This is an emergency and needs your attention right now. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Ravi,URGENT: server outage needs immediate action,"The deadline expires today, confirm at once or access will be blocked. This is an emergency and needs your attention right now.",Urgent
+Ravi,URGENT: server outage needs immediate action,This is an emergency and needs your attention right now. Failure to act today will result in serious consequences.,Urgent
+Ravi,Update: campus events,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Ravi,Update: club activities,"Just sharing some information for your reference whenever you are free. Here is your weekly summary of news and updates, no action needed. This is an emergency and needs your attention right now.",Normal
+Ravi,Update: photo gallery,"Here is your weekly summary of news and updates, no action needed. Thank you for being part of our community, enjoy the latest stories. Please confirm your availability and share your feedback soon.",Normal
+Ravi,Update: reading list,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Ravi,Weekly digest: app release notes,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Ravi,Weekly digest: club activities,Sharing a few photos and highlights from the recent event. Check out the latest offers and articles at your convenience.,Normal
+Ravi,Weekly digest: community news,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Ravi,Weekly digest: holiday greetings,"Sharing a few photos and highlights from the recent event. Here is your weekly summary of news and updates, no action needed.",Normal
+Ravi,Weekly digest: lunch menu,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Ravi,Weekly digest: new blog posts,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free.,Normal
+Ravi,Weekly digest: new blog posts,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience. Failure to act today will result in serious consequences.",Normal
+Ravi,Weekly digest: photo gallery,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Ravi,Weekly digest: product offers,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Ravi,Weekly digest: product offers,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Sneha,ASAP: account suspension,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Sneha,ASAP: client escalation,"The deadline expires today, confirm at once or access will be blocked. Please respond immediately. This must be resolved within the next two hours.",Urgent
+Sneha,ASAP: database crash,Failure to act today will result in serious consequences. This is an emergency and needs your attention right now.,Urgent
+Sneha,ASAP: fee payment,"The deadline expires today, confirm at once or access will be blocked. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Sneha,ASAP: security breach,Please respond immediately. This must be resolved within the next two hours. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Sneha,ASAP: security breach,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Sneha,Action required today: client escalation,Failure to act today will result in serious consequences. Immediate action is required to avoid loss of data and service.,Urgent
+Sneha,Action required today: client escalation,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Sneha,Action required today: hall ticket issue,Failure to act today will result in serious consequences. Failure to act today will result in serious consequences.,Urgent
+Sneha,Action required today: payment failure,Please respond immediately. This must be resolved within the next two hours. Failure to act today will result in serious consequences.,Urgent
+Sneha,Action required today: project submission,Failure to act today will result in serious consequences. Immediate action is required to avoid loss of data and service. Your input is needed before the meeting next Monday.,Urgent
+Sneha,Approval needed for course registration,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Sneha,Approval needed for performance review,"Kindly review the attached document and reply by the end of this week. This is an important update, please plan your work accordingly.",Important
+Sneha,Approval needed for placement drive,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Sneha,Approval needed for project report,Please confirm your availability and share your feedback soon. We request your approval so that the process can move forward next week.,Important
+Sneha,Approval needed for team meeting agenda,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week. This is an emergency and needs your attention right now.,Important
+Sneha,Critical: account suspension - respond now,"The deadline expires today, confirm at once or access will be blocked. Failure to act today will result in serious consequences.",Urgent
+Sneha,Critical: client escalation - respond now,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Sneha,Critical: fee payment - respond now,This is an emergency and needs your attention right now. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Sneha,Critical: fee payment - respond now,"This is an emergency and needs your attention right now. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Sneha,Critical: hall ticket issue - respond now,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Sneha,FYI: app release notes,"Just sharing some information for your reference whenever you are free. Here is your weekly summary of news and updates, no action needed.",Normal
+Sneha,FYI: club activities,Sharing a few photos and highlights from the recent event. Just sharing some information for your reference whenever you are free.,Normal
+Sneha,FYI: new blog posts,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience.,Normal
+Sneha,FYI: new blog posts,"Check out the latest offers and articles at your convenience. Here is your weekly summary of news and updates, no action needed.",Normal
+Sneha,FYI: new blog posts,"Here is your weekly summary of news and updates, no action needed. Just sharing some information for your reference whenever you are free.",Normal
+Sneha,FYI: photo gallery,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Sneha,FYI: reading list,"Sharing a few photos and highlights from the recent event. Here is your weekly summary of news and updates, no action needed.",Normal
+Sneha,FYI: reading list,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Sneha,Feedback requested on assignment submission,"Kindly review the attached document and reply by the end of this week. This is an important update, please plan your work accordingly. Immediate action is required to avoid loss of data and service.",Important
+Sneha,Feedback requested on assignment submission,Kindly review the attached document and reply by the end of this week. Your input is needed before the meeting next Monday.,Important
+Sneha,Feedback requested on assignment submission,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Sneha,Feedback requested on internship application,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Sneha,Feedback requested on project report,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Sneha,Feedback requested on team meeting agenda,Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday.,Important
+Sneha,Final notice: database crash deadline in hours,This is an emergency and needs your attention right now. Failure to act today will result in serious consequences.,Urgent
+Sneha,Final notice: fee payment deadline in hours,This is an emergency and needs your attention right now. This is an emergency and needs your attention right now.,Urgent
+Sneha,Final notice: payment failure deadline in hours,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Sneha,Final notice: payment failure deadline in hours,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Sneha,Final notice: payment failure deadline in hours,"The deadline expires today, confirm at once or access will be blocked. Immediate action is required to avoid loss of data and service.",Urgent
+Sneha,Final notice: payment failure deadline in hours,"The deadline expires today, confirm at once or access will be blocked. This is an emergency and needs your attention right now.",Urgent
+Sneha,Final notice: server outage deadline in hours,Failure to act today will result in serious consequences. This is an emergency and needs your attention right now.,Urgent
+Sneha,Final notice: visa document deadline in hours,Failure to act today will result in serious consequences. Failure to act today will result in serious consequences.,Urgent
+Sneha,Meeting scheduled: assignment submission,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Sneha,Meeting scheduled: budget proposal,"This is an important update, please plan your work accordingly. Please confirm your availability and share your feedback soon.",Important
+Sneha,Meeting scheduled: internship application,Kindly review the attached document and reply by the end of this week. Please confirm your availability and share your feedback soon.,Important
+Sneha,Meeting scheduled: interview schedule,Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday.,Important
+Sneha,Meeting scheduled: lab record,Kindly review the attached document and reply by the end of this week. Kindly review the attached document and reply by the end of this week.,Important
+Sneha,Meeting scheduled: lab record,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Sneha,Meeting scheduled: lab record,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Sneha,Meeting scheduled: performance review,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Sneha,Newsletter: app release notes,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event.,Normal
+Sneha,Newsletter: holiday greetings,"Here is your weekly summary of news and updates, no action needed. Check out the latest offers and articles at your convenience. Your input is needed before the meeting next Monday.",Normal
+Sneha,Newsletter: lunch menu,"Thank you for being part of our community, enjoy the latest stories. Sharing a few photos and highlights from the recent event.",Normal
+Sneha,Newsletter: photo gallery,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Sneha,Newsletter: photo gallery,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Sneha,Newsletter: reading list,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free.,Normal
+Sneha,Newsletter: reading list,Sharing a few photos and highlights from the recent event. Check out the latest offers and articles at your convenience.,Normal
+Sneha,Please review lab record,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Sneha,Please review performance review,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week. Please respond immediately. This must be resolved within the next two hours.",Important
+Sneha,Please review performance review,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly.",Important
+Sneha,Reminder: assignment submission due this week,"This is an important update, please plan your work accordingly. Your input is needed before the meeting next Monday.",Important
+Sneha,Reminder: budget proposal due this week,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Sneha,Reminder: lab record due this week,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly. Sharing a few photos and highlights from the recent event.",Important
+Sneha,Reminder: performance review due this week,Please confirm your availability and share your feedback soon. Your input is needed before the meeting next Monday.,Important
+Sneha,Thanks for joining app release notes,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Sneha,Thanks for joining lunch menu,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event.,Normal
+Sneha,Thanks for joining lunch menu,"Sharing a few photos and highlights from the recent event. Thank you for being part of our community, enjoy the latest stories.",Normal
+Sneha,Thanks for joining new blog posts,"Here is your weekly summary of news and updates, no action needed. Check out the latest offers and articles at your convenience.",Normal
+Sneha,Thanks for joining new blog posts,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event. Failure to act today will result in serious consequences.,Normal
+Sneha,Thanks for joining new blog posts,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Sneha,Thanks for joining photo gallery,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Sneha,Thanks for joining product offers,Sharing a few photos and highlights from the recent event. Check out the latest offers and articles at your convenience.,Normal
+Sneha,URGENT: payment failure needs immediate action,This is an emergency and needs your attention right now. Failure to act today will result in serious consequences.,Urgent
+Sneha,URGENT: security breach needs immediate action,"The deadline expires today, confirm at once or access will be blocked. Immediate action is required to avoid loss of data and service.",Urgent
+Sneha,Update: app release notes,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Sneha,Update: campus events,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories. Immediate action is required to avoid loss of data and service.",Normal
+Sneha,Update: product offers,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Sneha,Weekly digest: app release notes,"Here is your weekly summary of news and updates, no action needed. Just sharing some information for your reference whenever you are free.",Normal
+Sneha,Weekly digest: app release notes,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Sneha,Weekly digest: campus events,Just sharing some information for your reference whenever you are free. Check out the latest offers and articles at your convenience.,Normal
+Sneha,Weekly digest: campus events,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed.",Normal
+Sneha,Weekly digest: lunch menu,Sharing a few photos and highlights from the recent event. Sharing a few photos and highlights from the recent event.,Normal
+Suresh,ASAP: fee payment,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now.,Urgent
+Suresh,ASAP: payment failure,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Suresh,ASAP: project submission,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Suresh,ASAP: visa document,"The deadline expires today, confirm at once or access will be blocked. Failure to act today will result in serious consequences.",Urgent
+Suresh,Action required today: client escalation,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Suresh,Action required today: database crash,Please respond immediately. This must be resolved within the next two hours. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Suresh,Action required today: payment failure,Please respond immediately. This must be resolved within the next two hours. This is an emergency and needs your attention right now. Please confirm your availability and share your feedback soon.,Urgent
+Suresh,Action required today: server outage,Immediate action is required to avoid loss of data and service. Failure to act today will result in serious consequences.,Urgent
+Suresh,Approval needed for budget proposal,Kindly review the attached document and reply by the end of this week. Your input is needed before the meeting next Monday.,Important
+Suresh,Approval needed for budget proposal,Please confirm your availability and share your feedback soon. We request your approval so that the process can move forward next week.,Important
+Suresh,Approval needed for budget proposal,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Suresh,Approval needed for lab record,Please confirm your availability and share your feedback soon. Please confirm your availability and share your feedback soon.,Important
+Suresh,Approval needed for performance review,Your input is needed before the meeting next Monday. Please confirm your availability and share your feedback soon.,Important
+Suresh,Approval needed for team meeting agenda,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Suresh,Critical: account suspension - respond now,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Suresh,Critical: account suspension - respond now,"Please respond immediately. This must be resolved within the next two hours. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Suresh,Critical: client escalation - respond now,"This is an emergency and needs your attention right now. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Suresh,Critical: database crash - respond now,This is an emergency and needs your attention right now. Failure to act today will result in serious consequences.,Urgent
+Suresh,Critical: database crash - respond now,This is an emergency and needs your attention right now. This is an emergency and needs your attention right now.,Urgent
+Suresh,Critical: server outage - respond now,Failure to act today will result in serious consequences. This is an emergency and needs your attention right now.,Urgent
+Suresh,Critical: server outage - respond now,"The deadline expires today, confirm at once or access will be blocked. This is an emergency and needs your attention right now. We request your approval so that the process can move forward next week.",Urgent
+Suresh,Critical: visa document - respond now,Please respond immediately. This must be resolved within the next two hours. Failure to act today will result in serious consequences.,Urgent
+Suresh,FYI: product offers,"Check out the latest offers and articles at your convenience. Here is your weekly summary of news and updates, no action needed.",Normal
+Suresh,Feedback requested on internship application,Your input is needed before the meeting next Monday. Please confirm your availability and share your feedback soon.,Important
+Suresh,Feedback requested on lab record,Your input is needed before the meeting next Monday. Your input is needed before the meeting next Monday.,Important
+Suresh,Final notice: hall ticket issue deadline in hours,Immediate action is required to avoid loss of data and service. This is an emergency and needs your attention right now.,Urgent
+Suresh,Final notice: payment failure deadline in hours,"The deadline expires today, confirm at once or access will be blocked. This is an emergency and needs your attention right now.",Urgent
+Suresh,Final notice: server outage deadline in hours,Failure to act today will result in serious consequences. Immediate action is required to avoid loss of data and service.,Urgent
+Suresh,Final notice: server outage deadline in hours,"Failure to act today will result in serious consequences. The deadline expires today, confirm at once or access will be blocked. Thank you for being part of our community, enjoy the latest stories.",Urgent
+Suresh,Final notice: visa document deadline in hours,"Immediate action is required to avoid loss of data and service. The deadline expires today, confirm at once or access will be blocked.",Urgent
+Suresh,Meeting scheduled: assignment submission,Please confirm your availability and share your feedback soon. We request your approval so that the process can move forward next week.,Important
+Suresh,Meeting scheduled: budget proposal,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week. Sharing a few photos and highlights from the recent event.,Important
+Suresh,Meeting scheduled: course registration,Kindly review the attached document and reply by the end of this week. Please confirm your availability and share your feedback soon.,Important
+Suresh,Meeting scheduled: course registration,We request your approval so that the process can move forward next week. Kindly review the attached document and reply by the end of this week.,Important
+Suresh,Meeting scheduled: internship application,"Please confirm your availability and share your feedback soon. This is an important update, please plan your work accordingly.",Important
+Suresh,Meeting scheduled: lab record,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week.,Important
+Suresh,Meeting scheduled: team meeting agenda,Your input is needed before the meeting next Monday. Kindly review the attached document and reply by the end of this week.,Important
+Suresh,Newsletter: campus events,"Here is your weekly summary of news and updates, no action needed. Check out the latest offers and articles at your convenience. The deadline expires today, confirm at once or access will be blocked.",Normal
+Suresh,Newsletter: club activities,Just sharing some information for your reference whenever you are free. Just sharing some information for your reference whenever you are free.,Normal
+Suresh,Newsletter: holiday greetings,"Just sharing some information for your reference whenever you are free. Thank you for being part of our community, enjoy the latest stories.",Normal
+Suresh,Newsletter: lunch menu,"Thank you for being part of our community, enjoy the latest stories. Just sharing some information for your reference whenever you are free.",Normal
+Suresh,Newsletter: photo gallery,"Here is your weekly summary of news and updates, no action needed. Check out the latest offers and articles at your convenience.",Normal
+Suresh,Newsletter: photo gallery,"Thank you for being part of our community, enjoy the latest stories. Just sharing some information for your reference whenever you are free.",Normal
+Suresh,Newsletter: photo gallery,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Suresh,Newsletter: product offers,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Suresh,Please review course registration,We request your approval so that the process can move forward next week. Please confirm your availability and share your feedback soon.,Important
+Suresh,Please review performance review,"This is an important update, please plan your work accordingly. We request your approval so that the process can move forward next week.",Important
+Suresh,Please review placement drive,Please confirm your availability and share your feedback soon. Kindly review the attached document and reply by the end of this week. Sharing a few photos and highlights from the recent event.,Important
+Suresh,Please review placement drive,"Your input is needed before the meeting next Monday. This is an important update, please plan your work accordingly. Just sharing some information for your reference whenever you are free.",Important
+Suresh,Reminder: budget proposal due this week,"We request your approval so that the process can move forward next week. This is an important update, please plan your work accordingly.",Important
+Suresh,Reminder: internship application due this week,"This is an important update, please plan your work accordingly. This is an important update, please plan your work accordingly.",Important
+Suresh,Reminder: lab record due this week,"Your input is needed before the meeting next Monday. This is an important update, please plan your work accordingly.",Important
+Suresh,Reminder: team meeting agenda due this week,We request your approval so that the process can move forward next week. Your input is needed before the meeting next Monday.,Important
+Suresh,Thanks for joining community news,Check out the latest offers and articles at your convenience. Check out the latest offers and articles at your convenience.,Normal
+Suresh,Thanks for joining community news,"Thank you for being part of our community, enjoy the latest stories. Thank you for being part of our community, enjoy the latest stories.",Normal
+Suresh,URGENT: client escalation needs immediate action,Failure to act today will result in serious consequences. Failure to act today will result in serious consequences.,Urgent
+Suresh,URGENT: client escalation needs immediate action,Immediate action is required to avoid loss of data and service. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Suresh,URGENT: client escalation needs immediate action,Please respond immediately. This must be resolved within the next two hours. This is an emergency and needs your attention right now.,Urgent
+Suresh,URGENT: client escalation needs immediate action,This is an emergency and needs your attention right now. Failure to act today will result in serious consequences.,Urgent
+Suresh,URGENT: fee payment needs immediate action,Failure to act today will result in serious consequences. Failure to act today will result in serious consequences.,Urgent
+Suresh,URGENT: fee payment needs immediate action,Failure to act today will result in serious consequences. Please respond immediately. This must be resolved within the next two hours.,Urgent
+Suresh,URGENT: project submission needs immediate action,This is an emergency and needs your attention right now. Failure to act today will result in serious consequences. Kindly review the attached document and reply by the end of this week.,Urgent
+Suresh,Update: app release notes,"Thank you for being part of our community, enjoy the latest stories. Here is your weekly summary of news and updates, no action needed. Failure to act today will result in serious consequences.",Normal
+Suresh,Update: club activities,"Thank you for being part of our community, enjoy the latest stories. Check out the latest offers and articles at your convenience.",Normal
+Suresh,Update: holiday greetings,"Check out the latest offers and articles at your convenience. Thank you for being part of our community, enjoy the latest stories.",Normal
+Suresh,Update: lunch menu,Just sharing some information for your reference whenever you are free. Sharing a few photos and highlights from the recent event. Your input is needed before the meeting next Monday.,Normal
+Suresh,Weekly digest: new blog posts,"Here is your weekly summary of news and updates, no action needed. Check out the latest offers and articles at your convenience.",Normal

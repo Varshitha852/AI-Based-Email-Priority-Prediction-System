@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block content %}<h4>Reports &amp; Analytics</h4>
+<div class="row g-3 mb-3"><div class="col-lg-5"><div class="card-s"><h6>Your emails: {{ total }} processed</h6><canvas id="ch"></canvas></div></div>
+<div class="col-lg-7"><div class="card-s"><h6>Model performance (held-out test set)</h6>
+<p>Algorithm: {{ m.algorithm }} &middot; Version {{ m.version }} &middot; Accuracy <b>{{ (m.accuracy*100)|round(1) }}%</b> ({{ m.n_test }} test emails)</p>
+<table class="table table-sm"><tr><th>Class</th><th>Precision</th><th>Recall</th><th>F1</th></tr>
+{% for l in m.labels %}<tr><td>{{ l }}</td><td>{{ m.report[l].precision|round(3) }}</td><td>{{ m.report[l].recall|round(3) }}</td><td>{{ m.report[l]['f1-score']|round(3) }}</td></tr>{% endfor %}</table>
+<h6>Confusion matrix (rows = actual)</h6><table class="table table-sm table-bordered text-center"><tr><th></th>{% for l in m.labels %}<th>{{ l }}</th>{% endfor %}</tr>
+{% for row in m.confusion %}<tr><th>{{ m.labels[loop.index0] }}</th>{% for v in row %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</table>
+<small class="text-muted">Trained on a small synthetic demo dataset; real-world accuracy depends on representative labelled emails.</small></div></div></div>
+<div class="card-s"><h6>Controlled retraining</h6><p>{{ pending }} user correction(s) waiting.</p>
+<form method="post" action="{{ url_for('retrain') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="btn btn-navy" {{ 'disabled' if not pending }}>Retrain model with corrections</button></form>
+{% if versions %}<table class="table table-sm mt-3"><tr><th>Version</th><th>Accuracy</th><th>Corrections used</th></tr>{% for v in versions %}<tr><td>{{ v.version }}</td><td>{{ v.accuracy }}</td><td>{{ v.feedback_used }}</td></tr>{% endfor %}</table>{% endif %}</div>
+{% endblock %}{% block scripts %}<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script>new Chart(document.getElementById('ch'),{type:'bar',data:{labels:['Urgent','Important','Normal'],datasets:[{label:'Emails',data:[{{c.Urgent}},{{c.Important}},{{c.Normal}}],backgroundColor:['#dc3545','#fd7e14','#198754']}]},options:{plugins:{legend:{display:false}}}});</script>{% endblock %}

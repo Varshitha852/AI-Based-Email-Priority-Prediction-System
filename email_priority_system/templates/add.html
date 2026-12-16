@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}<h4>Add Email</h4><div class="card-s"><form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<div class="row g-3"><div class="col-md-6"><label class="form-label">Sender</label><input name="sender" class="form-control" required></div>
+<div class="col-md-6"><label class="form-label">Received</label><input name="received" type="datetime-local" value="{{ now }}" class="form-control"></div>
+<div class="col-12"><label class="form-label">Subject</label><input name="subject" class="form-control" required></div>
+<div class="col-12"><label class="form-label">Body</label><textarea name="body" rows="6" class="form-control" required></textarea></div></div>
+<button class="btn btn-navy mt-3">Save &amp; Predict Priority</button></form></div>{% endblock %}

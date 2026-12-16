@@ -1,0 +1,64 @@
+{
+  "version": "v20261120142359",
+  "trained_at": "2026-11-20T14:23:59",
+  "algorithm": "TF-IDF + Logistic Regression",
+  "n_train": 480,
+  "n_test": 120,
+  "feedback_used": 0,
+  "accuracy": 1.0,
+  "report": {
+    "Urgent": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40.0
+    },
+    "Important": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40.0
+    },
+    "Normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 120.0
+    }
+  },
+  "labels": [
+    "Urgent",
+    "Important",
+    "Normal"
+  ],
+  "confusion": [
+    [
+      40,
+      0,
+      0
+    ],
+    [
+      0,
+      40,
+      0
+    ],
+    [
+      0,
+      0,
+      40
+    ]
+  ]
+}

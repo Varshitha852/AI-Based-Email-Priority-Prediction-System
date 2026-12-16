@@ -1,0 +1,15 @@
+:root{--navy:#0b2447;--navy2:#19376d;--bg:#f4f7fb}
+body{background:var(--bg);font-family:'Segoe UI',system-ui,sans-serif}
+.sidebar{width:230px;min-height:100vh;background:var(--navy);color:#fff;padding:1.2rem .8rem;position:sticky;top:0;flex-shrink:0}
+.sidebar .brand{font-weight:700;font-size:1.15rem;margin-bottom:1.5rem}
+.sidebar a{display:block;color:#cbd5e8;padding:.6rem .8rem;border-radius:8px;text-decoration:none;transition:.2s;margin-bottom:.2rem}
+.sidebar a:hover,.sidebar a.active{background:var(--navy2);color:#fff}
+.topbar{background:#fff;border-bottom:1px solid #e3e8f0;padding:.7rem 1.5rem}
+.card-s{background:#fff;border:0;border-radius:14px;box-shadow:0 2px 10px rgba(11,36,71,.07);padding:1.2rem}
+.stat{border-left:5px solid var(--navy2)}.stat.urgent{border-color:#dc3545}.stat.important{border-color:#fd7e14}.stat.normal{border-color:#198754}
+.stat h2{margin:0;font-weight:700}
+.badge-p{padding:.35em .7em;border-radius:20px;color:#fff;font-size:.78rem;font-weight:600}
+.badge-p.urgent{background:#dc3545}.badge-p.important{background:#fd7e14}.badge-p.normal{background:#198754}
+.btn-navy{background:var(--navy2);color:#fff}.btn-navy:hover{background:var(--navy);color:#fff}
+.auth-box{max-width:420px;margin:8vh auto}.table tr{transition:.15s}.table-hover tbody tr:hover{background:#eef3fb}
+@media(max-width:768px){.sidebar{display:none}}
